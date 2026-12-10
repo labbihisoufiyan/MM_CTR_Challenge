@@ -1,0 +1,15 @@
+{
+  "tag": "mine_b2.0",
+  "emb_path": "/content/drive/MyDrive/MM_CTR_Challenge/outputs/task1/item_info_with_emb.parquet",
+  "col": "item_emb_d128",
+  "epochs": 1,
+  "batch": 4096,
+  "lr": 0.001,
+  "wd": 1e-05,
+  "drop": 0.3,
+  "d": 64,
+  "subset": 1.0,
+  "beta": 2.0,
+  "best_val_auc": 0.4340259420433151,
+  "n_tags": 11740
+}

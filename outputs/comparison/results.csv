@@ -1,0 +1,4 @@
+tag,emb_path,col,best_val_auc,beta,subset
+mine,/content/drive/MyDrive/MM_CTR_Challenge/outputs/task1/item_info_with_emb.parquet,item_emb_d128,0.4375998191253955,1.0,1.0
+mine_b0.0,/content/drive/MyDrive/MM_CTR_Challenge/outputs/task1/item_info_with_emb.parquet,item_emb_d128,0.4642858966837068,0.0,1.0
+mine_b2.0,/content/drive/MyDrive/MM_CTR_Challenge/outputs/task1/item_info_with_emb.parquet,item_emb_d128,0.4340259420433151,2.0,1.0

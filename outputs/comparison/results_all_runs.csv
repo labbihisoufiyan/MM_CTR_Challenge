@@ -1,0 +1,10 @@
+tag,emb_path,col,best_val_auc,subset
+dcnv2_mine,/content/drive/MyDrive/MM_CTR_Challenge/outputs/task1/item_info_with_emb.parquet,item_emb_d128,0.8989507679509974,1.0
+dcnv2_provided,/content/data/item_emb.parquet,item_emb_d128_v1,0.9123450186145176,1.0
+test10,/content/drive/MyDrive/MM_CTR_Challenge/outputs/task1/item_info_with_emb.parquet,item_emb_d128,0.3833797504608687,0.1
+test10_provided,/content/data/item_emb.parquet,item_emb_d128_v1,0.4913142294831734,0.1
+test10_v2,/content/drive/MyDrive/MM_CTR_Challenge/outputs/task1/item_info_with_emb.parquet,item_emb_d128,0.3875120937164971,0.1
+test10_v3,/content/drive/MyDrive/MM_CTR_Challenge/outputs/task1/item_info_with_emb.parquet,item_emb_d128,0.4509122788811024,0.1
+full_1ep_v3,/content/drive/MyDrive/MM_CTR_Challenge/outputs/task1/item_info_with_emb.parquet,item_emb_d128,0.8261261660630704,1.0
+dcnv2_mine,/content/drive/MyDrive/MM_CTR_Challenge/outputs/task1/item_info_with_emb.parquet,item_emb_d128,0.894005112046649,1.0
+dcnv2_provided,/content/data/item_emb.parquet,item_emb_d128_v1,0.9204060322313888,1.0
